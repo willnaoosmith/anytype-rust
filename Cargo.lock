@@ -248,7 +248,7 @@ dependencies = [
  "db-keystore",
  "dbus-secret-service-keyring-store",
  "futures",
- "keyring-core",
+ "keyring-core 0.7.2",
  "linux-keyutils-keyring-store",
  "parking_lot",
  "png",
@@ -293,7 +293,7 @@ version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6afd4ee68bf127d37d2eca62ec6ddb5871b58722273c8b6809119a51b4042111"
 dependencies = [
- "keyring-core",
+ "keyring-core 0.7.2",
  "log",
  "security-framework",
 ]
@@ -1362,7 +1362,7 @@ dependencies = [
  "anyhow",
  "clap",
  "futures",
- "keyring-core",
+ "keyring-core 0.7.2",
  "log",
  "regex",
  "serde",
@@ -1409,7 +1409,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "fec3a0f31addb56ee6d5c55599068d2093bc737469a448b34e426603ef61f93e"
 dependencies = [
  "dbus-secret-service",
- "keyring-core",
+ "keyring-core 0.7.2",
 ]
 
 [[package]]
@@ -2708,6 +2708,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "keyring-core"
+version = "1.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fb1e621458ca9c51aa110bd0339d4751a056b9576bf1253aee1aa560dda0fc9d"
+dependencies = [
+ "log",
+]
+
+[[package]]
 name = "lab"
 version = "0.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2840,7 +2849,7 @@ version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "07ce18cd294ff2e5de4ad61a8659a123e068859feafce12525511931f4f3d1a4"
 dependencies = [
- "keyring-core",
+ "keyring-core 0.7.2",
  "linux-keyutils",
 ]
 
@@ -6263,7 +6272,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a0e26ac29479a4b7f49d46afc9893122fc345430c6307d1fb7ac0d8d066c3f54"
 dependencies = [
  "byteorder",
- "keyring-core",
+ "keyring-core 0.7.2",
  "regex",
  "windows-sys 0.61.2",
  "zeroize",
@@ -6720,11 +6729,11 @@ dependencies = [
 
 [[package]]
 name = "zbus-secret-service-keyring-store"
-version = "0.3.0"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f9eaa71bfd72ff7ee11e747174d666ff0b9fcaa4b1df94ca119e7e64703d77f1"
+checksum = "4ccede190ba363386a24e8021c7f3848393976609ec9f5d1f8c6c09ef37075b4"
 dependencies = [
- "keyring-core",
+ "keyring-core 1.0.0",
  "secret-service",
  "zbus",
 ]
