@@ -1,0 +1,36 @@
+# anytype-rpc
+#
+# SPDX-FileCopyrightText: 2025-2026 Steve Schoettler
+# SPDX-License-Identifier: Apache-2.0
+# 
+[package]
+name = "anytype-rpc"
+version = "0.3.1"
+edition = "2024"
+description = "Anytype gRPC client"
+authors = ["Steve Schoettler <stevelr-git@pm.me>"]
+repository = "https://github.com/stevelr/anytype"
+homepage = "https://github.com/stevelr/anytype"
+license = "Apache-2.0"
+keywords = ["anytype", "client", "grpc"]
+categories = ["api-bindings"]
+readme = "README.md"
+
+[dependencies]
+chrono.workspace = true
+clap.workspace = true
+prost-types.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+snafu.workspace = true
+serde_yaml_ng = "0.10.0"
+tokio.workspace = true
+
+# grpc
+prost = "0.14.3"
+tonic = "0.14.4"
+tonic-prost = "0.14.4"
+
+[[bin]]
+name = "anytype-rpc"
+path = "src/bin/anytype-rpc.rs"
