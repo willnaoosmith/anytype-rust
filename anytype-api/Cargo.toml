@@ -54,7 +54,7 @@ linux-keyutils-keyring-store = { version = "0.2.1" }
 dbus-secret-service-keyring-store = { version = "0.3.3", features = ["crypto-rust", "vendored"] }
 zbus-secret-service-keyring-store = { version = "0.3.0", features = ["rt-async-io-crypto-rust"] }
 [target.'cfg(target_os = "windows")'.dependencies]
-windows-native-keyring-store = "0.5.1"
+windows-native-keyring-store = "1.0.0"
 
 [dev-dependencies]
 clap.workspace = true
