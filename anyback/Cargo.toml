@@ -76,7 +76,7 @@ tonic = { version = "0.14.4", optional = true }
 prost = { version = "0.14.3", optional = true }
 lru = { version = "0.16.3", optional = true }
 arboard = { version = "3.6", optional = true }
-zip = "8.1.0"
+zip = "8.6.0"
 
 [target.'cfg(any(target_os = "linux", target_os = "macos"))'.dependencies]
 nix = { version = "0.31.1", default-features = false, features = ["fs"] }
